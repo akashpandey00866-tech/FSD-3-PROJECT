@@ -11,10 +11,6 @@ const StudentForm = ({ initialData = {}, action }) => {
   const [state, formAction] = useActionState(action, initialState);
   const { errors, message, success } = state;
 
-  const handleChange = (formData, fieldName, value) => {
-    formData.set(fieldName, value);
-  };
-
   return (
     <form action={formAction} className="space-y-4 max-w-lg bg-white p-6 shadow rounded">
       {message && (
